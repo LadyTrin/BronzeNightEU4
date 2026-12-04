@@ -1,0 +1,6 @@
+culture = gehari_hiven
+religion = daughter_in_bronze
+is_city = no
+add_core = AD5
+owner = AD5
+controller = AD5

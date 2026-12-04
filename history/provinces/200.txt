@@ -1,0 +1,6 @@
+add_core = AA6
+owner = AA6
+culture = ice_human
+religion = daughter_in_bronze
+controller = AA6
+is_city = no

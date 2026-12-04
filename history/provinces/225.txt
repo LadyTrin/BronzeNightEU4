@@ -1,0 +1,6 @@
+culture = azeni_hiven
+religion = daughter_in_silver
+is_city = no
+add_core = AD1
+owner = AD1
+controller = AD1

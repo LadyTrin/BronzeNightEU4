@@ -1,0 +1,6 @@
+add_core = AA1
+owner = AA1
+culture = fyrenn_elf
+religion = red_flame
+controller = AA1
+is_city = no

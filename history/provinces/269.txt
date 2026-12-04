@@ -1,0 +1,6 @@
+culture = amber_dwarf
+religion = daughter_in_bronze
+is_city = no
+add_core = AE2
+owner = AE2
+controller = AE2

@@ -1,0 +1,6 @@
+add_core = AA4
+owner = AA4
+culture = sapphic_human
+religion = goldfather
+controller = AA4
+is_city = no

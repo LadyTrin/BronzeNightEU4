@@ -1,0 +1,3 @@
+culture = valleywall_aven
+religion = daughter_in_silver
+is_city = no

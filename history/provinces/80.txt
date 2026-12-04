@@ -1,0 +1,6 @@
+culture = maru_hiven
+religion = daughter_in_silver
+is_city = no
+add_core = AB3
+owner = AB3
+controller = AB3

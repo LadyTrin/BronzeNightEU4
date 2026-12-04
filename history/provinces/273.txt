@@ -1,0 +1,7 @@
+culture = kovin_hiven
+religion = daughter_in_silver
+is_city = no
+add_core = AE3
+add_core = AE4
+owner = AE3
+controller = AE3

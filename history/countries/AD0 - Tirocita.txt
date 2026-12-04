@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = noble_elite_reform
+government_rank = 1
+technology_group = western
+religion = daughter_in_silver
+capital = 229
+primary_culture = tirosi_hiven

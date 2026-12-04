@@ -1,0 +1,6 @@
+religion = daughter_in_silver
+is_city = no
+culture = kaskin_human
+add_core = AF0
+owner = AF0
+controller = AF0

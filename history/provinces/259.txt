@@ -1,0 +1,7 @@
+culture = brazog_orc
+religion = daughter_in_bronze
+is_city = no
+add_core = AD7
+add_core = AD8
+owner = AD7
+controller = AD7

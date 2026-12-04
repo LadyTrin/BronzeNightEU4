@@ -1,0 +1,7 @@
+culture = gater_human
+religion = daughter_in_bronze
+is_city = no
+add_core = AC8
+owner = AC8
+controller = AC8
+add_core = AD9

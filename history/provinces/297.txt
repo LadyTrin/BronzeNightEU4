@@ -1,0 +1,6 @@
+culture = gehari_orc
+religion = daughter_in_bronze
+is_city = no
+add_core = AD3
+owner = AD3
+controller = AD3

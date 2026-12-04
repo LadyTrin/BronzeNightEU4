@@ -1,0 +1,7 @@
+culture = brazog_orc
+religion = daughter_in_bronze
+is_city = no
+controller = AD4
+add_core = AC4
+add_core = AD4
+owner = AD4

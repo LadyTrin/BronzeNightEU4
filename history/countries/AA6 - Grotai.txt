@@ -1,0 +1,16 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = ice_human
+religion = daughter_in_bronze
+technology_group = eastern
+capital = 54
+1444.1.1 = { 
+	monarch = { 
+		name = "John"
+		dynasty = "Kai Rhon"
+		adm = 2
+		dip = 5
+		mil = 5
+	}
+}
+government_rank = 1

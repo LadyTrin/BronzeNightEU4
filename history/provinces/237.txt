@@ -1,0 +1,6 @@
+culture = amber_dwarf
+religion = daughter_in_bronze
+is_city = no
+add_core = AC6
+owner = AC6
+controller = AC6

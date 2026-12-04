@@ -1,0 +1,6 @@
+add_core = BA0
+owner = BA0
+culture = linmori_elven
+religion = daughter_in_bronze
+controller = BA0
+is_city = no

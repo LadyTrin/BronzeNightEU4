@@ -1,0 +1,41 @@
+# A region can only belong to one super region.
+
+miel_superregion = {
+	restrict_charter		# harder to get TC here.
+
+	miel_coast_region
+	ul_region
+	krin_firan_region
+	saffin_gulf_region
+	lithyr_valley_region
+}
+
+gedomgehar_superregion = {
+	restrict_charter		# harder to get TC here.
+	
+	azerdin_valley_region
+	khurr_region
+	north_syl_region
+	gehar_region
+}
+
+walmitaal_superregion = {
+	restrict_charter		# harder to get TC here.
+	
+	lingard
+	dyralon_islands_region
+}
+
+eastern_europe_superregion = {
+	restrict_charter		# harder to get TC here.
+
+	poland_region
+	baltic_region
+	russia_region
+	ruthenia_region
+	carpathia_region
+	balkan_region
+	crimea_region
+	ural_region
+}
+

@@ -1,0 +1,6 @@
+add_core = AB6
+owner = AB6
+culture = fyrun_dwarf
+religion = red_flame
+controller = AB6
+is_city = no

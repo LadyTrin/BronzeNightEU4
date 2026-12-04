@@ -1,0 +1,7 @@
+culture = vezten_elven
+religion = daughter_in_silver
+is_city = no
+add_core = AD6
+owner = AD6
+controller = AD6
+add_core = AD7

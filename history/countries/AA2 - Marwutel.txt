@@ -1,0 +1,21 @@
+government = monarchy
+add_government_reform = autocracy_reform
+primary_culture = marwu_elf
+add_accepted_culture = karask_elf
+add_accepted_culture = maru_hiven
+
+add_historical_friend = AA3
+
+religion = daughter_in_silver
+technology_group = eastern
+capital = 83
+1444.1.1 = { 
+	monarch = { 
+		name = "Kyren"
+		dynasty = "Ul Marwutel"
+		adm = 2
+		dip = 5
+		mil = 5
+	}
+}
+government_rank = 2

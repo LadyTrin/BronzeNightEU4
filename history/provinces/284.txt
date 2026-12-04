@@ -1,0 +1,6 @@
+culture = gehari_human
+religion = daughter_in_bronze
+is_city = no
+add_core = AD4
+owner = AD4
+controller = AD4

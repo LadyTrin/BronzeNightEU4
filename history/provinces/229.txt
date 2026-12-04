@@ -1,0 +1,6 @@
+culture = tirosi_hiven
+religion = daughter_in_silver
+is_city = no
+add_core = AD0
+owner = AD0
+controller = AD0

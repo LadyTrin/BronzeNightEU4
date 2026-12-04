@@ -1,0 +1,70 @@
+#Tiros-Tirocita
+march = {
+	first = AC1
+	second = AD0
+	start_date = 900.1.1
+}
+
+
+#Kithastriz-Modra Bak
+vassal = {
+	first = AC2
+	second = AC3
+	start_date = 900.1.1
+}
+
+
+#kithasatriz-delastriz
+alliance = {
+	first = AC2
+	second = AD7
+	start_date = 900.1.1
+}
+
+
+#coes beleva-verno
+vassal = {
+	first = AC5
+	second = AC8
+	start_date = 900.1.1
+}
+
+
+#azenzamek-strazby
+vassal = {
+	first = AD1
+	second = AE1
+	start_date = 900.1.1
+}
+
+
+#rel'azen-mar'azen
+alliance = {
+	first = AB9
+	second = AC0
+	start_date = 900.1.1
+}
+
+
+#azenzamek-ambergon
+alliance = {
+	first = AD2
+	second = AD1
+	start_date = 900.1.1
+}
+
+
+##Gehar
+
+#gehar-dursk
+vassal = {
+	first = AD3
+	second = AD4
+	start_date = 900.1.1
+}
+#gehar-gronnburk
+march = {
+	first = AD3
+	second = AD5
+	start_date = 900.1.1
+}

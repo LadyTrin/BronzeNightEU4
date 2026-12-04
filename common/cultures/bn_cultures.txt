@@ -1,0 +1,404 @@
+# Do not change tags in here without changing every other reference to them.
+# If adding new groups or cultures, make sure they are unique.
+#
+# Union tags do not suffer from the 'same_culture_group' tax penalty.
+# Primary tags are the first choice for rebel factions seeking cultural independence.
+#
+# graphical_culture = westerngfx
+# second_graphical_culture = muslimgfx (fallback if the first does not exist)
+
+
+miellian = {
+	graphical_culture = westerngfx
+
+	hardaten_human = {
+		primary = AA0 #thevigrahd
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	karask_elf = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+
+	marwu_elf = {
+		#primary = AB4 #far iethein
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	karask_hiven= {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+
+	maru_hiven = {
+		#primary = AB3 #iethein
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	hardaten_hiven = {
+		#primary = AB3 #iethein
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	frostwing_aven = {
+		#primary = AA9 #velecev
+		
+		dynasty_names = {
+			"Gregina"
+			}
+	}
+
+	dynasty_names = {
+		"Tim" "Bob"
+	}
+	male_names = {
+		Adam
+	}
+	female_names = {
+		Amy
+	}
+}
+
+paswan = {
+	graphical_culture = westerngfx
+
+	sapphire_human = {
+		#primary = AA0 #thevigrahd
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	goron_human = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+
+	dyrathar_human = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	dynasty_names = {
+		"Tim" "Bob"
+	}
+	male_names = {
+		Adam
+	}
+	female_names = {
+		Amy
+	}
+}
+
+
+radis = {
+	graphical_culture = westerngfx
+
+	firan_hiven = {
+		#primary = AA0 #thevigrahd
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	firenn_human = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+
+	fyrenn_elf = {
+		"Tim" "Bob"
+	}
+	
+	fyrun_dwarf = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	male_names = {
+		Adam
+	}
+	female_names = {
+		Amy
+	}
+}
+
+gehari = {
+	graphical_culture = westerngfx
+
+	gehari_orc = {
+		#primary = AA0 #thevigrahd
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	gehari_human = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+
+	gehari_hiven = {
+		"Tim" "Bob"
+	}
+	
+	steel_dwarf = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	male_names = {
+		Adam
+	}
+	female_names = {
+		Amy
+	}
+}
+
+iyron = {
+	graphical_culture = westerngfx
+
+	sapphic_human = {
+		#primary = AA9 #velecev
+		
+		dynasty_names = {
+			"Gregina"
+			}
+	}
+	
+	cobolt_dwarf = {
+		#primary = AA9 #velecev
+		
+		dynasty_names = {
+			"Gregina"
+			}
+	}
+
+	ice_human = {
+		#primary = AA9 #velecev
+		
+		dynasty_names = {
+			"Gregina"
+			}
+	}
+
+	dynasty_names = {
+		"Tim" "Bob"
+	}
+	male_names = {
+		Adam
+	}
+	female_names = {
+		Amy
+	}
+}
+
+kovazeni= {
+	graphical_culture = westerngfx
+
+	kaskin_human {
+		#primary = AA0 #thevigrahd
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	azeni_hiven = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+		
+	amber_dwarf = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+		
+	kovin_hiven = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	valleywall_aven = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	male_names = {
+		Adam
+	}
+	female_names = {
+		Amy
+	}
+}
+
+khuran = {
+	graphical_culture = westerngfx
+
+	tirosi_hiven = {
+		#primary = AA0 #thevigrahd
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+
+	brazog_orc = {
+		"Tim" "Bob"
+	}
+	
+	gater_human = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	tiran_human = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	vezten_elven = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	male_names = {
+		Adam
+	}
+	female_names = {
+		Amy
+	}
+}
+
+lingardic = {
+	graphical_culture = westerngfx
+
+	linmor_human = {
+		#primary = AA0 #thevigrahd
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	linmori_elven = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+
+	lingardic_dwarf = {
+		"Tim" "Bob"
+	}
+	
+	gardman_human = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	male_names = {
+		Adam
+	}
+	female_names = {
+		Amy
+	}
+}
+
+undead = {
+	graphical_culture = westerngfx
+
+	ashen_undead {
+		#primary = AA0 #thevigrahd
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	male_names = {
+		Adam
+	}
+	female_names = {
+		Amy
+	}
+}
+
+rotten = {
+	graphical_culture = westerngfx
+
+	frozen_rotten {
+		#primary = AA0 #thevigrahd
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	male_names = {
+		Adam
+	}
+	female_names = {
+		Amy
+	}
+}

@@ -1,0 +1,6 @@
+add_core = AA0
+owner = AA0
+culture = hardaten_hiven
+religion = daughter_in_bronze
+controller = AA0
+is_city = no

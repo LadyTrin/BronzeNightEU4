@@ -1,0 +1,6 @@
+######################################################
+
+namespace = muslim_school_events
+namespace = muslim_school_opinion_events
+
+#Change opinion between schools

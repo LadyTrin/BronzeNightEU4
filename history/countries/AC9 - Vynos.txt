@@ -1,0 +1,7 @@
+government = republic
+add_government_reform = peasants_republic
+government_rank = 1
+technology_group = western
+religion = daughter_in_bronze
+capital = 238
+primary_culture = gater_human

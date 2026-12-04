@@ -1,0 +1,6 @@
+culture = vezten_elven
+religion = daughter_in_silver
+is_city = no
+add_core = AC3
+owner = AC3
+controller = AC3

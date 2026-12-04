@@ -1,0 +1,20 @@
+government = monarchy
+add_government_reform = autocracy_reform
+primary_culture = karask_elf
+add_accepted_culture = maru_hiven
+add_historical_friend = AA1
+add_historical_friend = AA2
+religion = daughter_in_silver
+technology_group = eastern
+capital = 96
+1444.1.1 = { 
+	monarch = { 
+		name = "Eishara"
+		dynasty = "Ul Karask"
+		adm = 2
+		dip = 5
+		mil = 5
+		female = yes
+	}
+}
+government_rank = 2

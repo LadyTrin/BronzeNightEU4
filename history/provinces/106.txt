@@ -1,0 +1,6 @@
+religion = daughter_in_silver
+is_city = no
+add_core = AB1
+owner = AB1
+culture = karask_hiven
+controller = AB1

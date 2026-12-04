@@ -1,0 +1,3 @@
+culture = sapphire_human
+religion = daughter_in_bronze
+is_city = no

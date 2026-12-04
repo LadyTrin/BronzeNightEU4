@@ -1,0 +1,6 @@
+religion = daughter_in_bronze
+is_city = no
+culture = azeni_hiven
+add_core = AE7
+owner = AE7
+controller = AE7

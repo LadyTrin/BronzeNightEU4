@@ -1,0 +1,21 @@
+#Uppland, contains Stockholm, Uppsala & Nyköping.
+#add_core = 
+#owner = 
+#controller = 
+#culture = hardaten_human
+religion = red_flame
+base_tax = 4
+base_production = 4
+trade_goods = grain
+base_manpower = 5
+is_city = yes
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+center_of_trade = 1
+#add_permanent_province_modifier = { 
+#	name = pop_human
+#	duration = -1
+#}
+culture = firenn_human

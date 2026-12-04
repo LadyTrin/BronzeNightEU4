@@ -1,0 +1,6 @@
+add_core = AB2
+owner = AB2
+culture = frostwing_aven
+religion = daughter_in_silver
+controller = AB2
+is_city = no

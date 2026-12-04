@@ -1,0 +1,6 @@
+add_core = AC0
+owner = AC0
+culture = azeni_hiven
+religion = daughter_in_silver
+controller = AC0
+is_city = no

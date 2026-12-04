@@ -1,0 +1,9 @@
+add_core = AB0
+owner = AB0
+base_tax = 1
+base_manpower = 1
+base_production = 1
+culture = frostwing_aven
+religion = daughter_in_silver
+controller = AB0
+is_city = no

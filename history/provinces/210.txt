@@ -1,0 +1,6 @@
+add_core = AA2
+owner = AA2
+culture = marwu_elf
+religion = daughter_in_silver
+controller = AA2
+is_city = no

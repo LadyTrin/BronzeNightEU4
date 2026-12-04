@@ -1,0 +1,98 @@
+# England-Scotland
+#union = {
+#	first = ENG
+#	second = SCO
+#	start_date = 1603.3.24
+#	end_date = 1640.1.1
+#}
+
+### SUBJECTS
+
+#Ygoron - Ygrai
+vassal = {
+	first = AA8
+	second = AA9
+	start_date = 900.1.1
+}
+
+
+#Lithyggur - Sapphire League
+march = {
+	first = AA4
+	second = AA5
+	start_date = 900.1.1
+}
+#Lithyggur - Grotai
+march = {
+	first = AA4
+	second = AA6
+	start_date = 900.1.1
+}
+
+
+#Firanrah subjects
+vassal = {
+	first = AA1
+	second = AB4
+	start_date = 900.1.1
+}
+vassal = {
+	first = AA1
+	second = AB5
+	start_date = 900.1.1
+}
+vassal = {
+	first = AA1
+	second = AB6
+	start_date = 900.1.1
+}
+vassal = {
+	first = AA1
+	second = AB8
+	start_date = 900.1.1
+}
+
+
+#Karask
+march = {
+	first = AA3
+	second = AB0
+	start_date = 900.1.1
+}
+march = {
+	first = AA3
+	second = AB1
+	start_date = 900.1.1
+}
+
+
+#Marwutel
+march = {
+	first = AA2
+	second = AB2
+	start_date = 900.1.1
+}
+march = {
+	first = AA2
+	second = AB3
+	start_date = 900.1.1
+}
+
+
+### ALLIANCES
+
+
+#Marwutel - Karask
+alliance = {
+	first = AA2
+	second = AA3
+	start_date = 900.1.1
+}
+
+
+#Kahl Hardat - Firanrah
+alliance = {
+	first = AA0
+	second = AA1
+	start_date = 900.1.1
+}

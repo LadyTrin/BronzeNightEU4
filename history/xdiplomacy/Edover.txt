@@ -1,0 +1,37 @@
+# England-Scotland
+#union = {
+#	first = ENG
+#	second = SCO
+#	start_date = 1603.3.24
+#	end_date = 1640.1.1
+#}
+
+
+#Edover - Tario
+march = {
+	first = AF0
+	second = AF1
+	start_date = 1444.1.1
+}
+
+#Edover - new loln
+crown_colony = {
+	first = AF0
+	second = AF2
+	start_date = 1444.1.1
+}
+
+#Edover - Beva 
+crown_colony = {
+	first = AF0
+	second = AF3
+	start_date = 1444.1.1
+}
+
+#Edover - Kayanni
+crown_colony = {
+	first = AF0
+	second = AF4
+	start_date = 1444.1.1
+}
+

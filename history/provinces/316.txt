@@ -1,0 +1,6 @@
+culture = tiran_human
+religion = daughter_in_bronze
+is_city = no
+add_core = AD0
+owner = AD0
+controller = AD0

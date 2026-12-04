@@ -1,0 +1,3 @@
+religion = daughter_in_silver
+is_city = no
+culture = maru_hiven

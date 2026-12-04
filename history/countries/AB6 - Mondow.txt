@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+technology_group = western
+religion = red_flame
+capital = 112
+primary_culture = fyrun_dwarf

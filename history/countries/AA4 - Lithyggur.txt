@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = cobolt_dwarf
+add_accepted_culture = sapphic_human
+add_harmonized_religion = goldfather
+religion = path_of_gold
+technology_group = eastern
+capital = 122
+1444.1.1 = { 
+	monarch = { 
+		name = "Ramarol"
+		dynasty = "Goldnail"
+		adm = 2
+		dip = 5
+		mil = 5
+	}
+}
+government_rank = 2

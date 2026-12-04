@@ -1,0 +1,6 @@
+religion = daughter_in_silver
+is_city = no
+culture = azeni_hiven
+add_core = AB9
+owner = AB9
+controller = AB9

@@ -1,0 +1,2 @@
+religion = daughter_in_silver
+is_city = no

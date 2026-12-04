@@ -1,0 +1,7 @@
+government = republic
+add_government_reform = oligarchy_reform
+government_rank = 2
+technology_group = western
+religion = daughter_in_silver
+capital = 161
+primary_culture = tirosi_hiven

@@ -1,0 +1,6 @@
+culture = sapphire_human
+religion = daughter_in_bronze
+is_city = no
+owner = AC5
+controller = AC5
+add_core = AC5

@@ -1,0 +1,3 @@
+culture = maru_hiven
+religion = daughter_in_bronze
+is_city = no

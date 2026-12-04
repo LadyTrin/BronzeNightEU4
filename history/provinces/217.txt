@@ -1,0 +1,6 @@
+culture = valleywall_aven
+religion = daughter_in_silver
+is_city = no
+add_core = AF2
+owner = AF2
+controller = AF2

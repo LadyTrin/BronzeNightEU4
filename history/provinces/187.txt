@@ -1,0 +1,6 @@
+culture = tirosi_hiven
+religion = daughter_in_silver
+is_city = no
+add_core = AC1
+owner = AC1
+controller = AC1

@@ -1,0 +1,6 @@
+owner = AB8
+culture = firenn_human
+religion = red_flame
+controller = AB8
+is_city = no
+add_core = AB8

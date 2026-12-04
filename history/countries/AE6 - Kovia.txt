@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 2
+technology_group = western
+religion = daughter_in_silver
+capital = 271
+primary_culture = kovin_hiven

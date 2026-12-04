@@ -1,0 +1,19 @@
+government = republic
+add_government_reform = merchants_reform
+primary_culture = hardaten_human
+add_accepted_culture = maru_hiven
+add_historical_friend = AA1
+religion = daughter_in_bronze
+technology_group = western
+capital = 1
+1444.1.1 = { 
+	monarch = { 
+		name = "Garlin"
+		dynasty = "Masterhill"
+		adm = 4
+		dip = 2
+		mil = 6
+		culture = cobolt_dwarf
+	}
+}
+government_rank = 2

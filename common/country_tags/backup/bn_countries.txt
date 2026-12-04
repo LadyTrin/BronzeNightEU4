@@ -1,0 +1,17 @@
+#Miel, Keleve
+AA0 = "countries/Kahl Hardat.txt"
+AA1 = "countries/Firanrah.txt"
+AA2 = "countries/Marwutel.txt"
+AA3 = "countries/Karask.txt"
+AA4 = "countries/Lithyggur.txt"
+AA5 = "countries/Sapphire League.txt"
+AA6 = "countries/Grotai.txt"
+AA7 = "countries/Coes Vemeha.txt"
+AA8 = "countries/Ygoron.txt"
+AA9 = "countries/Ygrai.txt"
+
+AB0 = "countries/Nurte-Kar.txt"
+AB1 = "countries/Millinten.txt"
+
+#?
+#AZ0 = "countries/.txt"

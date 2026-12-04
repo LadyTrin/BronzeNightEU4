@@ -1,0 +1,6 @@
+culture = lingardic_dwarf
+religion = daughter_in_bronze
+is_city = no
+add_core = BA0
+owner = BA0
+controller = BA0

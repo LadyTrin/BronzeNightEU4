@@ -1,0 +1,7 @@
+government = monarchy
+add_government_reform = noble_elite_reform
+government_rank = 2
+technology_group = western
+religion = daughter_in_bronze
+capital = 179
+primary_culture = linmor_human

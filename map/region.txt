@@ -1,0 +1,316 @@
+# A province can only belong to one region!
+
+# random_new_world_region is used for RNW. Must be first in this list.
+random_new_world_region = {
+}
+
+########################################
+# Keleve                              #
+########################################
+
+miel_coast_region = {
+	areas = {
+		kahl_hardat_area
+		bayon_coast_area
+		quiet_hills_area
+		mithrilwood_area
+		hardatshield_area
+		miel_plains_area
+		lower_valden_area
+		crescent_coast_area
+		zaphyr_forest_area
+	}
+}
+
+
+ul_region = {
+	areas = {
+		ullenvul_area
+		litensar_area
+		marwutel_area
+		iswin_area
+		trynneshield_area
+		deep_ulwoods_area
+		heart_of_miel_area
+		karask_area
+		icedusk_area
+		millin_area
+		rimewind_forest_area
+	}
+}
+
+krin_firan_region = {
+	areas = {
+		firanten_area
+		chalat_area
+		first_front_area
+		red_forest_area
+		triskelion_grave_area
+		icerot_basin_area
+		mondow_area
+		reddvolf_area
+		deshenar_area
+	}
+}
+
+saffin_gulf_region = {
+	areas = {
+		sapphire_coast_area
+		lazuli_hills_area
+		saffinmir_area
+		tedul_gate_area
+		hedul_flats_area
+		miritmar_area
+	}
+}
+
+lithyr_valley_region = {
+	areas = {
+		lithyr_mountains_area
+		iyronshore_area
+		beglyk_area
+		grotai_area
+	}
+}
+
+dyralon_islands_region = {
+	areas = {
+		ygrai_area
+		ygoron_area
+		izer_isles_area
+		tailpoint_isles_area
+		gateway_islands_area
+	}
+}
+
+azerdin_valley_region = {
+	areas = {
+		ambergon_area
+		amber_hills_area
+		kask_pass_area
+		azeni_throne_area
+		azeni_fields_area
+		azeni_shield_area
+		kanbi_hills_area
+		kovin_valley_area
+		lytinn_area
+		ilys_area
+	}
+}
+
+khurr_region = {
+	areas = {
+		inner_tiros_area
+		outer_tiros_area
+		north_khurr_bridge_area
+		citas_area
+		north_khuradan_area
+		south_khuradan_area
+		kithan_area
+		brazgan_area
+		delacz_area
+		lenaye_area
+	}
+}
+
+north_syl_region = {
+	areas = {
+		veran_gap_area
+		kahl_veran_area
+	}
+}
+
+gehar_region = {
+	areas = {
+		tirwood_forest_area
+		gronnburk_area
+		berahomm_area
+		gehari_plains_area
+		dursk_bay_area
+		gehari_isles_area
+		east_veyawood_area
+	}
+}
+
+lingard = {
+	areas = {
+		south_khurr_bridge_area
+		inner_linmor_area
+		outer_linmor_area
+		cimencor_area
+	}
+}
+
+############
+carribeans_region = {
+	areas = {
+		cuba_area
+		east_cuba_area
+		hispaniola_area
+		dominica_area
+		greater_antilles_area
+		leeward_islands_area
+		windward_islands_area
+		lucayan_area
+	}
+	monsoon = {
+		00.06.01
+		00.11.30
+	}
+}
+
+#Sea Regions
+baltic_sea_region = {
+	areas = {
+		baltic_area
+		kattegat_area
+	}
+}
+
+north_atlantic_region = {
+	areas = {
+		north_sea_area
+		norwegian_sea_area
+		white_sea_area
+		celtic_sea_area
+		english_channel_area
+		bay_of_biscay_area
+		north_atlantic_area
+		denmark_strait_area
+	}
+}
+
+american_east_coast_region = {
+	areas = {
+		sea_of_labrador_area
+		hudson_bay_sea_area
+		gulf_of_st_lawrence_area
+		gulf_stream_area
+	}
+}
+
+mediterrenean_region = {
+	areas = {
+		eastern_mediterrenean_area
+		western_mediterrenean_area
+		black_sea_area
+	}
+}
+
+caribbean_sea_region = {
+	areas = {
+		bahama_channel_area
+		coast_of_guyana_area
+		caribbean_sea_area
+		gulf_of_mexico_area
+		sargasso_sea_area
+	}
+}
+
+
+west_african_sea_region = {
+	areas = {
+		west_african_coast_sea_area
+		gulf_of_guinea_sea_area
+	}
+}
+
+west_indian_ocean_region = {
+	areas = {
+		western_indian_ocean_area
+		swahili_coast_sea_area
+	}
+}
+
+arabian_sea_region = {
+	areas = {
+		arabian_sea_area
+		persian_gulf_area
+		red_sea_area
+	}
+}
+
+east_indian_ocean_region = {
+	areas = {
+		eastern_indian_ocean_area
+		bay_of_bengal_area
+		andaman_sea_area
+	}
+}
+
+south_indian_ocean_region = {
+	areas = {
+		south_indian_ocean_area
+	}
+}
+
+south_china_sea_region = {
+	areas = {
+		java_sea_area
+		south_china_sea_area
+		celebes_sea_area
+		banda_arafura_seas_area
+	}
+}
+
+east_china_sea_region = {
+	areas = {
+		east_china_sea_area
+		philipine_sea_area
+		sea_of_japan_area
+		sea_of_okhotsk_area
+	}
+}
+
+north_west_pacific_region = {
+	areas = {
+		east_pacific_ocean_area
+	}
+}
+
+south_west_pacific_region = {
+	areas = {
+		coral_sea_area
+		tasman_sea_area
+		great_australian_bight_area
+	}
+}
+
+south_east_pacific_region = {
+	areas = {
+		south_pacific_area
+		polynesian_triangle_area
+	}
+}
+
+north_east_pacific_region = {
+	areas = {
+		north_pacific_area
+		north_pacific_coast_area
+		berring_sea_area
+		gulf_of_alaska_area
+	}
+}
+
+pacific_south_america_region = {
+	areas = {
+		chilean_sea_area
+		sea_of_grau_area
+		gulf_of_panama_area
+	}
+}
+
+atlantic_south_america_region = {
+	areas = {
+		coast_of_brazil_sea_area
+		argentine_sea_area
+	}
+}
+
+south_atlantic_region = {
+	areas = {
+		south_atlantic_area
+		skeleton_coast_area
+		cape_of_storms_area
+	}
+}

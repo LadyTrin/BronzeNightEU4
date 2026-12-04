@@ -1,0 +1,6 @@
+religion = daughter_in_silver
+is_city = no
+culture = karask_elf
+add_core = AA3
+owner = AA3
+controller = AA3

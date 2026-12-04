@@ -1,0 +1,2 @@
+religion = red_flame
+is_city = no
