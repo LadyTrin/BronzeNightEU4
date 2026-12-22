@@ -1,6 +1,6 @@
-culture = dyrathar_human
+culture = linmori_elven
 religion = daughter_in_bronze
 is_city = no
-add_core = AC2
-owner = BA1
-controller = BA1
+owner = BA5
+controller = BA5
+add_core = BA5

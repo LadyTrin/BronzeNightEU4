@@ -12,6 +12,6 @@ replace_path="events"
 replace_path="decisions"
 replace_path="common/great_projects"
 
-name="Bronze Night"
+name="Bronze Night EU$"
 supported_version="1.38.*"
-path="C:/Users/user/Documents/Paradox Interactive/Europa Universalis IV/mod/BronzeNight"
+path="C:/Users/user/Documents/Paradox Interactive/Europa Universalis IV/mod/BronzeNightEU4"

@@ -1,6 +1,6 @@
-culture = dyrathar_human
+culture = gardman_human
 religion = daughter_in_bronze
 is_city = no
-add_core = AC3
-owner = BA2
-controller = BA2
+owner = BA4
+controller = BA4
+add_core = BA4

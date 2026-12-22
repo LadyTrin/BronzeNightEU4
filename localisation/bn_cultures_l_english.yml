@@ -51,6 +51,11 @@
   linmori_elven: "Linmori Elven"
   lingardic_dwarf: "Lingardic Dwarf"
   gardman_human: "Gardman Human"
+  skylder_orc: "Skylder Orc"
+  skylid_elven: "Skylid Elven"
+  
+    barszan: "Barszan"
+    sahalin_human: "Sahalin Human"
   
   
   undead:"Undead"

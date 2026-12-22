@@ -1,0 +1,6 @@
+add_core = BA5
+owner = BA5
+culture = gardman_human
+religion = daughter_in_bronze
+controller = BA5
+is_city = no

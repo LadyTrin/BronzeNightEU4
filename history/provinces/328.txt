@@ -1,0 +1,6 @@
+add_core = BA4
+owner = BA4
+culture = gardman_human
+religion = daughter_in_bronze
+controller = BA4
+is_city = no

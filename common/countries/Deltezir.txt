@@ -1,0 +1,4 @@
+graphical_culture = westerngfx
+color = { 
+	43 97 136 
+}

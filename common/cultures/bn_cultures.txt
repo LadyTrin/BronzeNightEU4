@@ -357,6 +357,49 @@ lingardic = {
 			}
 	}
 	
+	aslari_human = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	skylder_orc = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	skylid_elven = {
+		#primary = AA1 #svitos
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
+	male_names = {
+		Adam
+	}
+	female_names = {
+		Amy
+	}
+}
+
+barszan = {
+	graphical_culture = westerngfx
+
+	sahalin_human {
+		#primary = AA0 #thevigrahd
+		
+		dynasty_names = {
+			"Greg"
+			}
+	}
+	
 	male_names = {
 		Adam
 	}

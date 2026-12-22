@@ -1,3 +1,6 @@
 culture = gardman_human
 religion = daughter_in_bronze
 is_city = no
+add_core = BA4
+owner = BA4
+controller = BA4

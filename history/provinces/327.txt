@@ -1,0 +1,7 @@
+add_core = BA4
+owner = BA4
+culture = lingardic_dwarf
+religion = daughter_in_bronze
+controller = BA4
+is_city = no
+add_core = BA6
